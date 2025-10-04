@@ -1,0 +1,14 @@
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/bin/Debug/net10.0/LowLevel
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/bin/Debug/net10.0/LowLevel.deps.json
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/bin/Debug/net10.0/LowLevel.runtimeconfig.json
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/bin/Debug/net10.0/LowLevel.dll
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/bin/Debug/net10.0/LowLevel.pdb
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/LowLevel.GeneratedMSBuildEditorConfig.editorconfig
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/LowLevel.AssemblyInfoInputs.cache
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/LowLevel.AssemblyInfo.cs
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/LowLevel.csproj.CoreCompileInputs.cache
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/LowLevel.dll
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/refint/LowLevel.dll
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/LowLevel.pdb
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/LowLevel.genruntimeconfig.cache
+/home/stefonalfaro/Documents/CodeLearning/C#/LowLevel/obj/Debug/net10.0/ref/LowLevel.dll
